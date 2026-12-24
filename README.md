@@ -9,7 +9,7 @@ Software Development Intern at Omnisavant AI, working on a real-time voice and c
 - **[PathFlow](https://github.com/anothercodingguy/pathflow)** ([live](https://thepathflow.online)): tracing and debugging for AI agents. A Python SDK records every LLM call, tool call and retrieval, and nine detectors flag loops, retries and token spikes.
 - **[Job Match Agent](https://github.com/anothercodingguy/job-match-agent)** ([live](https://job-match-agent-seven.vercel.app)): semantic job search with a tool-calling agent. On my 20-case eval it scored 0.54 precision@5 against 0.17 for keyword search.
 - **[Semantic LLM Gateway](https://github.com/anothercodingguy/SemanticLLM)** ([live](https://semantic-llm.vercel.app)): trims long prompts, answers repeat questions from a Qdrant cache, and routes each prompt to a small or large model.
-- **[Vidhived.ai](https://github.com/anothercodingguy/vidhived-ai)** ([live](https://vidhived-ai.vercel.app)): splits a contract PDF into clauses and scores each one for legal risk with Llama 3.3.
+- **[Vidhived.ai](https://github.com/anothercodingguy/vidhived-ai)** ([live](https://vidhived-ai.vercel.app)): splits a contract PDF into clauses and scores each one for legal risk with GPT-OSS 120B.
 - **[The Watcher](https://github.com/anothercodingguy/The-Watcher)**: three-person team project for spotting and fixing unhealthy services on Kubernetes. I built the visualizer, the forecaster and the Render deployment.
 
 ## Research

@@ -1,17 +1,25 @@
 # Suyash Singh
 
-AI/ML & Backend Engineer · CS (Data Science) @ MIT Bengaluru · Published Researcher (ICDDS 2025)
+Final-year Computer Science (Data Science) student at Manipal Institute of Technology, Bengaluru. I build AI agents, LLM applications and the backends they run on.
 
-Building production-grade AI systems — LLM infra, RAG, and self-healing distributed systems.
+Software Development Intern at Omnisavant AI, working on a real-time voice and chat agent. Previously AI Intern at Turing.
 
-## Featured Projects
-- **PathFlow** — AI debugging platform correlating logs/traces/git history for root-cause analysis
-- **Semantic LLM Gateway** — Sub-50ms caching LLM router with automatic fallback (FastAPI, Qdrant, Groq)
-- **The Watcher** — Self-healing AIOps platform, 11+ microservices, 5,000+ RPS validated
-- **KnowledgeBridge** — RAG-based Q&A over technical docs (Haystack)
-- **SENNs** — Published research on GDPR-compliant machine unlearning (ICDDS 2025)
+## Projects
 
-## Skills
-Python · TypeScript · PyTorch · FastAPI · Kubernetes · Qdrant · Docker · AWS/GCP · PostgreSQL
+- **[PathFlow](https://github.com/anothercodingguy/pathflow)** ([live](https://thepathflow.online)): tracing and debugging for AI agents. A Python SDK records every LLM call, tool call and retrieval, and nine detectors flag loops, retries and token spikes.
+- **[Job Match Agent](https://github.com/anothercodingguy/job-match-agent)** ([live](https://job-match-agent-seven.vercel.app)): semantic job search with a tool-calling agent. On my 20-case eval it scored 0.54 precision@5 against 0.17 for keyword search.
+- **[Semantic LLM Gateway](https://github.com/anothercodingguy/SemanticLLM)** ([live](https://semantic-llm.vercel.app)): trims long prompts, answers repeat questions from a Qdrant cache, and routes each prompt to a small or large model.
+- **[Vidhived.ai](https://github.com/anothercodingguy/vidhived-ai)** ([live](https://vidhived-ai.vercel.app)): splits a contract PDF into clauses and scores each one for legal risk with Llama 3.3.
+- **[The Watcher](https://github.com/anothercodingguy/The-Watcher)**: three-person team project for spotting and fixing unhealthy services on Kubernetes. I built the visualizer, the forecaster and the Render deployment.
 
-📫 suyashs787@gmail.com · [suyash.website](https://www.suyash.website) · Bengaluru, India
+## Research
+
+[Self-Erasing Neural Networks](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11344675) (IEEE ICDDS 2025, co-author): makes a trained network forget specific data using over 50% less time than full retraining.
+
+## Tools I use
+
+Python, TypeScript, FastAPI, Next.js, React, PostgreSQL, Qdrant, PyTorch, LiveKit, Docker, AWS
+
+## Contact
+
+[suyash.website](https://www.suyash.website) · [LinkedIn](https://www.linkedin.com/in/suyashin/) · suyashs787@gmail.com
